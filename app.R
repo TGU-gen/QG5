@@ -909,7 +909,7 @@ server <- function(input, output, session) {
   })
   observeEvent(input$cite, showModal(modalDialog(
     title = "Jak citovat tuto aplikaci", easyClose = TRUE, footer = modalButton("Zavřít"),
-    p(paste0("Urban, T. (", format(Sys.Date(), "%Y"), "). QG 4: GWAS - asociační analýza (verze ", app_version,
+    p(paste0("Urban, T. (", format(Sys.Date(), "%Y"), "). QG 5: GWAS - asociační analýza (verze ", app_version,
              ") [Interaktivní webová aplikace]. Mendelova univerzita v Brně. [https://tgu-gen.github.io/QG5]")))))
   # režim: nabídka znaků, příkladů a metod
   observeEvent(input$mode, {
